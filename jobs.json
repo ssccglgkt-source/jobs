@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-15T07:06:31.103466Z",
+ "updated": "2026-12-15T09:30:22.907378Z",
  "jobs": [
+  {
+   "kind": "gov",
+   "title": "Fitter, Electrician and More",
+   "org": "RRC ER",
+   "posts": "3304 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-21",
+   "link": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Engineer (FTA Gr II), Project Supervisor (FTA Gr III)",
+   "org": "BHEL",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/bhel-recruitment-2026-project-supervisor-project-engineer-3084412",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "CVS",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/cvs-recruitment-2026-assistant-professor-3088913",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Technical Support - II",
+   "org": "AIIMS Rajkot",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-20",
+   "link": "https://www.freejobalert.com/articles/aiims-rajkot-project-technical-support-ii-recruitment-2026-3090650",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Food Safety Officer, Veterinary Assistant",
+   "org": "GSSC",
+   "posts": "32 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/gssc-recruitment-2026-veterinary-assistant-food-safety-officer-3090646",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "AMU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/amu-assistant-professor-contractual-foreign-languages-recruitment-2026-3090602",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Faculty",
+   "org": "DBRAU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/dbrau-faculty-recruitment-2026-apply-online-3090592",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate, Project Assistant and More",
+   "org": "CSIR NBRI",
+   "posts": "38 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/csir-nbri-recruitment-2026-walkin-for-38-project-associate-project-assistant-and-more-posts-3090590",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow, Field Assistant",
+   "org": "IISER-Kolkata",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/iiser-kolkata-recruitment-2026-junior-research-fellow-field-assistant-3090567",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Psychological Counsellor",
+   "org": "IIM Raipur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/iim-raipur-psychological-counsellor-recruitment-2026-3090563",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate, Junior Research Fellow and More",
+   "org": "NESAC",
+   "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/nesac-recruitment-2026-project-associate-junior-research-fellow-3090561",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Staff Nurse",
+   "org": "IIM Raipur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/iim-raipur-staff-nurse-recruitment-2026-3090559",
+   "pwbd": 1
+  },
   {
    "kind": "gov",
    "title": "Gynaecologist",
@@ -17,15 +125,6 @@
    "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
    "last": "2027-01-15",
    "link": "https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-materials-recruitment-2026-3090526",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Gram Rozgar Sahayak",
-   "org": "Janpad Panchayat Orchha",
-   "posts": "33 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-04",
-   "link": "https://www.freejobalert.com/articles/janpad-panchayat-orchha-gram-rozgar-sahayak-recruitment-2026-3090521",
    "pwbd": 1
   },
   {
@@ -1142,15 +1241,6 @@
    "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
    "last": "2026-12-16",
    "link": "https://www.freejobalert.com/articles/dpar-puducherry-upper-division-clerk-recruitment-2026-3088916",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Assistant Professor",
-   "org": "CVS",
-   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2026-12-30",
-   "link": "https://www.freejobalert.com/articles/cvs-recruitment-2026-assistant-professor-3088913",
    "pwbd": 1
   },
   {
@@ -2321,15 +2411,6 @@
    "posts": "56 कुल पोस्ट (इनमें PwBD आरक्षित)",
    "last": "2026-12-24",
    "link": "https://www.freejobalert.com/articles/aiims-gorakhpur-recruitment-2026-professor-associate-professor-3084439",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Project Engineer (FTA Gr II), Project Supervisor (FTA Gr III)",
-   "org": "BHEL",
-   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2026-12-16",
-   "link": "https://www.freejobalert.com/articles/bhel-recruitment-2026-project-supervisor-project-engineer-3084412",
    "pwbd": 1
   },
   {
