@@ -1,4 +1,3200 @@
 {
- "updated": "2026-12-18T22:20:43.798186Z",
- "jobs": []
+ "updated": "2026-12-18T22:56:10.008070Z",
+ "jobs": [
+  {
+   "kind": "gov",
+   "title": "Police Patil",
+   "org": "Sub-Divisional Magistrate Office, Erandol",
+   "posts": "41 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/sub-divisional-magistrate-office-erandol-police-patil-recruitment-2026-3092145",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Associate Professor",
+   "org": "NIT Arunachal Pradesh",
+   "posts": "11 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-29",
+   "link": "https://www.freejobalert.com/articles/nit-arunachal-pradesh-associate-professor-recruitment-2026-3092141",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate, Project Assistant and More",
+   "org": "CSIR-CIMFR",
+   "posts": "47 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-13",
+   "link": "https://www.freejobalert.com/articles/csir-cimfr-recruitment-2026-project-associate-project-assistant-3092137",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Store Keeper, Accountant and More",
+   "org": "MHU",
+   "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-11",
+   "link": "https://www.freejobalert.com/articles/mhu-recruitment-2026-store-keeper-accountant-3092135",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Police Patil",
+   "org": "SDO Amalner",
+   "posts": "47 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/sdo-amalner-police-patil-recruitment-2026-3092127",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Collector Office Chhatrapati Sambhajinagar",
+   "posts": "282 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-03",
+   "link": "https://www.freejobalert.com/articles/collector-office-chhatrapati-sambhajinagar-revenue-recruitment-2026-3092101",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Assistant (Trainee)",
+   "org": "EDC",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/edc-recruitment-2026-junior-assistant-trainee-3092097",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Site Engineer, Junior Engineer and More",
+   "org": "NPCC",
+   "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/npcc-recruitment-2026-junior-engineer-site-engineer-3092091",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "ANH",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/anh-recruitment-2026-senior-resident-3092087",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Assistant",
+   "org": "CSR&TI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/csr-ti-project-assistant-recruitment-2026-3092079",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Trade Apprentice, Technician Apprentice",
+   "org": "IOCL",
+   "posts": "34 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/iocl-recruitment-2026-trade-apprentice-3092050",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Young Professional-I",
+   "org": "ICAR-CIFE",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/icar-cife-young-professional-i-yp-i-recruitment-2026-3092047",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident (HPB)",
+   "org": "ACTREC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/actrec-senior-resident-hpb-recruitment-2026-3092024",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Technical Support- III",
+   "org": "NIPER Raebareli",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/niper-raebareli-recruitment-2026-project-technical-support-iii-3092022",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "Padmabhushan Vasantraodada Patil Mahavidyalaya",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-02",
+   "link": "https://www.freejobalert.com/articles/padmabhushan-vasantraodada-patil-mahavidyalaya-recruitment-2026-3092012",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident, Senior Demonstrator",
+   "org": "AIIMS Bibinagar",
+   "posts": "63 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-18",
+   "link": "https://www.freejobalert.com/articles/aiims-bibinagar-recruitment-2026-apply-online-for-63-senior-resident-and-senior-demonstrator-posts-3087977",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Tahsil Office Hingoli",
+   "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tahsil-office-hingoli-revenue-servant-kotwal-recruitment-2026-3091993",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Sr. Hindi Translator, Jr. Hindi Translator",
+   "org": "WAPCOS",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-06",
+   "link": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-hindi-translator-sr-hindi-translator-3091829",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Emergency Medical Officer",
+   "org": "TMC HBCH Varanasi",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/tmc-hbch-varanasi-emergency-medical-officer-recruitment-2026-3091972",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientific Officer (Healthcare Data Scientist)",
+   "org": "HBCH & RC Punjab",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/hbch-rc-punjab-scientific-officer-healthcare-data-recruitment-2026-3091962",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Accounts Officer",
+   "org": "APSC",
+   "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-20",
+   "link": "https://www.freejobalert.com/articles/apsc-assistant-accounts-officer-recruitment-2026-3091948",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Skilled Assistant (Electronics Mechanic)",
+   "org": "Government Polytechnic College Betul",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-20",
+   "link": "https://www.freejobalert.com/articles/government-polytechnic-college-betul-skilled-recruitment-2026-3091926",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate-I",
+   "org": "DU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-11",
+   "link": "https://www.freejobalert.com/articles/du-project-associate-i-recruitment-2026-3091878",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Specialist Senior Resident (BMT)",
+   "org": "ACTREC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/actrec-specialist-senior-resident-bmt-recruitment-2026-3091867",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "TMC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/tmc-senior-resident-medical-oncology-recruitment-2026-3091848",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Guest Faculty",
+   "org": "IHE",
+   "posts": "14 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/ihe-recruitment-2026-guest-faculty-3091842",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Guest Faculty (Assistant Professor)",
+   "org": "HJU",
+   "posts": "14 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-02",
+   "link": "https://www.freejobalert.com/articles/hju-recruitment-2026-guest-faculty-assistant-professor-3091815",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "General Manager",
+   "org": "NFDC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-27",
+   "link": "https://www.freejobalert.com/articles/nfdc-general-manager-recruitment-2026-apply-online-3078778",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate, Project Assistant and More",
+   "org": "CSIR NBRI",
+   "posts": "38 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/csir-nbri-recruitment-2026-walkin-for-38-project-associate-project-assistant-and-more-posts-3090590",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate-II, Senior Project Associate",
+   "org": "CSIR-IMTECH",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/csir-imtech-recruitment-2026-apply-online-for-2-project-associate-senior-project-associate-posts-3089315",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Clerk cum Data Entry Operator, Cleaner and More",
+   "org": "Udupi Zilla Panchayat",
+   "posts": "194 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/udupi-zilla-panchayat-recruitment-2026-apply-offline-for-194-clerk-cum-data-entry-operator-cleaner-and-more-posts-3091809",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Agriculture Officer, Assistant Agriculture Officer",
+   "org": "KEA",
+   "posts": "1082 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/kea-ao-aao-recruitment-2026-27-3091805",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor (Urban Development Management)",
+   "org": "Doon University",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-18",
+   "link": "https://www.freejobalert.com/articles/doon-university-professor-urban-development-recruitment-2026-3091803",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "Doon University",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-18",
+   "link": "https://www.freejobalert.com/articles/doon-university-recruitment-2026-assistant-professor-3091801",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Associate Professor (Life Science)",
+   "org": "Doon University",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-18",
+   "link": "https://www.freejobalert.com/articles/doon-university-associate-professor-life-science-recruitment-2026-3091799",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Laboratory Assistant, Junior Scientific Officer and More",
+   "org": "NFSU",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/nfsu-recruitment-2026-laboratory-assistant-3091795",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Agriculture Officer, Assistant Agriculture Officer",
+   "org": "KEA",
+   "posts": "304 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/kea-recruitment-2026-agriculture-officer-3091783",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "ABGH",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/abgh-recruitment-2026-senior-resident-3091753",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Resident Doctors",
+   "org": "Pt. MMMH",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/pt-mmmh-junior-resident-doctors-recruitment-2026-3091749",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Chairperson / Member",
+   "org": "CWC",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-19",
+   "link": "https://www.freejobalert.com/articles/cwc-recruitment-2026-chairperson-member-3091733",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Post-Doctoral Fellow",
+   "org": "PPSM",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/ppsm-post-doctoral-fellow-recruitment-2026-3091699",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Research Scientist, Project Technical Support and More",
+   "org": "AIIMS Bhubaneswar",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-project-research-scientist-3091687",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Field Investigator",
+   "org": "IISER Bhopal",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/iiser-bhopal-field-investigator-recruitment-2026-3091670",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "TGT (English), TGT (Social Science)",
+   "org": "CIE Experimental Basic School",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/cie-experimental-basic-school-recruitment-2027-tgt-3091636",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Security Officer Gr.-II, Security Inspector",
+   "org": "IIT Kharagpur",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-16",
+   "link": "https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-assistant-security-officer-3091595",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Full-Time / Part-Time Specialist, Senior Resident",
+   "org": "ESIC Bhiwadi",
+   "posts": "32 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/esic-hospital-bhiwadi-recruitment-2026-3091585",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Intern",
+   "org": "CSIR-CDRI",
+   "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/csir-cdri-research-intern-recruitment-2026-3091539",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "ESIC",
+   "posts": "32 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/esic-recruitment-2026-senior-resident-3091533",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Tahsil Office, Digras",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tahsil-office-digras-revenue-servant-kotwal-recruitment-2026-3091510",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Technologist, Technical Officer and More",
+   "org": "AIIMS Nagpur",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/aiims-nagpur-nuclear-medicine-recruitment-2026-technologist-3091506",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Assistant",
+   "org": "RBU",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/rbu-recruitment-2026-research-assistant-3091502",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Mahsul Sevak (Kotwal)",
+   "org": "Tahsil Office Arni",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tahsil-office-arni-mahsul-sevak-kotwal-recruitment-2026-3091498",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Technical Assistant",
+   "org": "Siddharth University",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-27",
+   "link": "https://www.freejobalert.com/articles/siddharth-university-technical-assistant-bba-recruitment-2026-3091484",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate (Ecosystem & Community)",
+   "org": "IIM Mumbai",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/iim-mumbai-project-associate-ecosystem-community-recruitment-2026-3091476",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Engineer, Technical Associate and More",
+   "org": "NIOT",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-06",
+   "link": "https://www.freejobalert.com/articles/niot-recruitment-2026-project-engineer-and-technical-associate-3091459",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Junior Assistant, Typist and More",
+   "org": "Siddipet District",
+   "posts": "30 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/siddipet-district-recruitment-2026-apply-offline-for-30-junior-assistant-typist-and-more-posts-3091457",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Mahsul Sevak (Kotwal)",
+   "org": "Tahsil Office Zari Jamani",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tahsil-office-zari-jamani-mahsul-sevak-kotwal-recruitment-2026-3091441",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Tahsil Office Kelapur",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tahsil-office-kelapur-revenue-servant-kotwal-recruitment-2026-3091437",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Pharmacist, Medical Officer and More",
+   "org": "DHFWS Jalpaiguri",
+   "posts": "38 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/dhfws-jalpaiguri-recruitment-2026-apply-online-for-38-pharmacist-medical-officer-and-more-posts-3091435",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident (Paediatric Oncology)",
+   "org": "TMC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/tmc-senior-resident-paediatric-oncology-recruitment-2026-3091421",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Storekeeper",
+   "org": "CSL",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/csl-storekeeper-recruitment-2026-3091419",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Umarkhed District",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/umarkhed-district-revenue-servant-recruitment-2026-apply-offline-3091401",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Ghatanji District",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/ghatanji-district-revenue-servant-recruitment-2026-apply-offline-for-9-posts-3091395",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Mahsul Sevak (Kotwal)",
+   "org": "Yavatmal District",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/yavatmal-district-mahsul-sevak-kotwal-recruitment-2026-3091393",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Assistant, Typist and More",
+   "org": "Mahabubnagar District",
+   "posts": "14 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/mahabubnagar-district-recruitment-2026-junior-assistant-3091388",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Junior Assistant, Mali and More",
+   "org": "Mancherial District",
+   "posts": "16 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/mancherial-district-recruitment-2026-apply-offline-for-16-junior-assistant-mali-and-more-posts-3091383",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Sevak (Kotwal)",
+   "org": "Jalna District",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/jalna-district-revenue-sevak-recruitment-2026-3091379",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Senior Resident",
+   "org": "IGIMS",
+   "posts": "195 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-11",
+   "link": "https://www.freejobalert.com/articles/igims-senior-resident-recruitment-2026-apply-offline-for-195-posts-3091360",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Steno, Assistant and More",
+   "org": "ITPO",
+   "posts": "46 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/itpo-recruitment-2026-apply-online-for-46-junior-steno-assistant-and-more-posts-3074441",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Institute Post-Doctoral Fellowship",
+   "org": "IIT (ISM) Dhanbad",
+   "posts": "15 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iit-ism-dhanbad-institute-post-doctoral-fellowship-recruitment-2026-3091350",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Young Professional-II",
+   "org": "ICAR-IARI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-12",
+   "link": "https://www.freejobalert.com/articles/icar-iari-young-professional-ii-yp-ii-recruitment-2026-3091345",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "JRA/SRA/RA",
+   "org": "MNNIT Allahabad",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/mnnit-allahabad-jra-sra-ra-computer-science-recruitment-2026-3091319",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Group IV and Class IV Backlog Posts (Persons with Disabilities)",
+   "org": "Mahabubnagar District Collectorate",
+   "posts": "14 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/mahabubnagar-district-collectorate-recruitment-2026-group-and-class-3091259",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Linked Person",
+   "org": "ISI Kolkata",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/isi-kolkata-project-linked-person-recruitment-2026-3091257",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Linked Person (Project Assistant as per DST)",
+   "org": "ISI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/isi-project-linked-person-project-assistant-as-per-recruitment-2026-3091255",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "High School Teacher",
+   "org": "MPSC",
+   "posts": "57 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-02-04",
+   "link": "https://www.freejobalert.com/articles/mpsc-recruitment-2026-high-school-teacher-3091251",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Deputy Director General (Technical)",
+   "org": "NISE",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-15",
+   "link": "https://www.freejobalert.com/articles/nise-deputy-director-general-technical-recruitment-2026-3091247",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Tahsil Office Jaoli (Medha)",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tahsil-office-jaoli-medha-recruitment-2026-revenue-servant-kotwal-3091219",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Sevak (Kotwal)",
+   "org": "Taluka Selection Committee Dharashiv",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/taluka-selection-committee-dharashiv-revenue-sevak-recruitment-2026-3091209",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Registrar, Counsellor and More",
+   "org": "IIT Kharagpur",
+   "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-03",
+   "link": "https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-assistant-registrar-counsellor-3084545",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Deputy Registrar",
+   "org": "DMU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-11",
+   "link": "https://www.freejobalert.com/articles/dmu-deputy-registrar-recruitment-2026-3090793",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Engineering Graduate Apprentice, Diploma Apprentice and More",
+   "org": "MDL",
+   "posts": "200 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-06",
+   "link": "https://www.freejobalert.com/articles/mdl-recruitment-2026-engineering-graduate-apprentice-3091175",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Sevak (Kotwal)",
+   "org": "Revenue Department",
+   "posts": "109 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/revenue-department-revenue-sevak-kotwal-recruitment-2026-3091164",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Scientist (AI Expert)",
+   "org": "PU Chandigarh",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/pu-chandigarh-project-scientist-ai-expert-recruitment-2026-3091162",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate-I",
+   "org": "CSIR-NEIST",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/csir-neist-project-associate-i-recruitment-2026-3091158",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Deputy Registrar",
+   "org": "NFSU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/nfsu-deputy-registrar-contractual-recruitment-2026-3091151",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Registrar, Controller of Examinations and More",
+   "org": "PU",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-15",
+   "link": "https://www.freejobalert.com/articles/pu-recruitment-2026-registrar-controller-of-examinations-3091149",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Block Data Manager, Community Health Assistant (Urban)",
+   "org": "CMOH Purulia",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-03",
+   "link": "https://www.freejobalert.com/articles/cmoh-purulia-recruitment-2026-community-health-assistant-3091147",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Assistant Professor and More",
+   "org": "ESIC",
+   "posts": "85 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/esic-recruitment-2026-professor-assistant-professor-3091110",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Typist, Junior Assistant and More",
+   "org": "Khammam District",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/khammam-district-recruitment-2026-typist-junior-assistant-3091106",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor of Agril. Extension",
+   "org": "UAS Dharwad",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/uas-dharwad-assistant-professor-of-agril-extension-recruitment-2026-3091091",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Associate",
+   "org": "Hansraj College",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/hansraj-college-research-associate-ra-recruitment-2026-3091081",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Technical Assistant (Class-3)",
+   "org": "GSSSB",
+   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/gsssb-technical-assistant-class-3-recruitment-2026-3091077",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Young Professional-1",
+   "org": "ICAR-IARI",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/icar-iari-young-professional-1-recruitment-2026-3091064",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "JNMC AMU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/jnmc-amu-senior-resident-radiodiagnosis-recruitment-2026-3091042",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Safety Manager",
+   "org": "IIM Indore",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/iim-indore-safety-manager-recruitment-2026-3091036",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Sub-Divisional Officer Office Bhokardan",
+   "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/sub-divisional-officer-office-bhokardan-recruitment-2026-kotwal-3091034",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Tahsil Office Bhandara",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tahsil-office-bhandara-recruitment-2026-revenue-servant-kotwal-3091032",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Typist, Lab Attendant and More",
+   "org": "Wanaparthy District",
+   "posts": "11 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/wanaparthy-district-recruitment-2026-typist-lab-attendant-3091030",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Sevak (Kotwal)",
+   "org": "Sub-Divisional Officer Office, Ambad",
+   "posts": "17 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/sub-divisional-officer-office-ambad-recruitment-2026-revenue-sevak-3091022",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Kotwal, Revenue Servant and More",
+   "org": "Sub-Divisional Officer Office, Partur",
+   "posts": "11 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/sub-divisional-officer-office-partur-recruitment-2026-kotwal-3091020",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Apprentice (Finance & Accounts), Apprentice (Information Technology)",
+   "org": "IREDA",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/ireda-recruitment-2026-apprentice-3091002",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Revenue Servant (Kotwal)",
+   "org": "Taluka Selection Committee Ausa",
+   "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/taluka-selection-committee-ausa-revenue-servant-recruitment-2026-3090921",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Village Panchayat Secretary",
+   "org": "Kancheepuram Rural Development and Panchayat Raj Department",
+   "posts": "67 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/kancheepuram-rural-development-and-panchayat-raj-recruitment-2026-3090988",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Registrar, Controller of Examinations and More",
+   "org": "Alagappa University",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-20",
+   "link": "https://www.freejobalert.com/articles/alagappa-university-recruitment-2026-registrar-3090972",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Director of Physical Education",
+   "org": "Raja Shivchhatrapati Arts & Commerce College",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/raja-shivchhatrapati-arts-commerce-college-director-recruitment-2026-3090939",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Associate-I, Project Associate-I (PAT-I)",
+   "org": "CSIR-AMPRI",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-03",
+   "link": "https://www.freejobalert.com/articles/csir-ampri-recruitment-2026-project-associate-research-associate-3090917",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Manager, Senior Manager and More",
+   "org": "PSB",
+   "posts": "171 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/psb-recruitment-2026-manager-senior-manager-3086094",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Public Prosecutor-cum-Assistant Government Pleader",
+   "org": "KEA",
+   "posts": "52 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/kea-assistant-public-prosecutor-cum-assistant-government-pleader-recruitment-2026-apply-online-for-52-posts-3082246",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate-I",
+   "org": "IIT Jammu",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/iit-jammu-project-associate-i-recruitment-2026-3090898",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident/Medical Officer",
+   "org": "TMC",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/tmc-senior-resident-medical-officer-recruitment-2026-3090889",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Associate",
+   "org": "NIPER Mohali",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/niper-mohali-research-associate-recruitment-2026-3090885",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor",
+   "org": "IIT Mandi",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-14",
+   "link": "https://www.freejobalert.com/articles/iit-mandi-recruitment-2026-professor-associate-professor-3090870",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Data Manager, Project Assistant (Stores & Purchase)",
+   "org": "THSTI",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/thsti-recruitment-2026-project-assistant-data-manager-3090840",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "SGMH",
+   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/sgmh-recruitment-2026-senior-resident-3090816",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Medical Officer",
+   "org": "DVC",
+   "posts": "16 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/dvc-medical-officer-recruitment-2026-3090812",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "IIT Ropar",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/iit-ropar-junior-research-fellow-jrf-physics-recruitment-2026-3090804",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Driver cum Support Staff, Staff Nurse and More",
+   "org": "CMHO Balrampur",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/cmho-balrampur-recruitment-2026-driver-cum-support-staff-nurse-3090798",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Field Assistant, Young Professional and More",
+   "org": "ICAR-CAZRI",
+   "posts": "24 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/icar-cazri-recruitment-2026-field-assistant-young-professional-3090796",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Guest Faculty / Teaching Assistant",
+   "org": "Gandhigram Rural Institute",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/gandhigram-rural-institute-guest-faculty-teaching-recruitment-2026-3090769",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Mali, Junior Assistant and More",
+   "org": "Collector Office, Mancherial District",
+   "posts": "16 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/collector-office-mancherial-district-recruitment-2026-mali-3090703",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Engineer (FTA Gr II), Project Supervisor (FTA Gr III)",
+   "org": "BHEL",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/bhel-recruitment-2026-project-supervisor-project-engineer-3084412",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "CVS",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/cvs-recruitment-2026-assistant-professor-3088913",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Technical Support - II",
+   "org": "AIIMS Rajkot",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-20",
+   "link": "https://www.freejobalert.com/articles/aiims-rajkot-project-technical-support-ii-recruitment-2026-3090650",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Food Safety Officer, Veterinary Assistant",
+   "org": "GSSC",
+   "posts": "32 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/gssc-recruitment-2026-veterinary-assistant-food-safety-officer-3090646",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "AMU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/amu-assistant-professor-contractual-foreign-languages-recruitment-2026-3090602",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Faculty",
+   "org": "DBRAU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/dbrau-faculty-recruitment-2026-apply-online-3090592",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow, Field Assistant",
+   "org": "IISER-Kolkata",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/iiser-kolkata-recruitment-2026-junior-research-fellow-field-assistant-3090567",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Psychological Counsellor",
+   "org": "IIM Raipur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/iim-raipur-psychological-counsellor-recruitment-2026-3090563",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate, Junior Research Fellow and More",
+   "org": "NESAC",
+   "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/nesac-recruitment-2026-project-associate-junior-research-fellow-3090561",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Staff Nurse",
+   "org": "IIM Raipur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/iim-raipur-staff-nurse-recruitment-2026-3090559",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Gynaecologist",
+   "org": "IIM Raipur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/iim-raipur-gynaecologist-part-time-recruitment-2026-3090549",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "IIT Jammu",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-15",
+   "link": "https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-materials-recruitment-2026-3090526",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "GBU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/gbu-assistant-professor-on-contract-for-fixed-recruitment-2026-3090501",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Project Associate",
+   "org": "CSIR IMTECH",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/csir-imtech-senior-project-associate-recruitment-2026-apply-online-3090485",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "MTS, Driver and More",
+   "org": "Goa SSC",
+   "posts": "676 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/goa-ssc-group-c-recruitment-2026-3090472",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Executive Assistant",
+   "org": "TISS",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/tiss-executive-assistant-recruitment-2026-3085802",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Assistant, Field Investigator",
+   "org": "IGNTU",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-06",
+   "link": "https://www.freejobalert.com/articles/igntu-recruitment-2026-field-investigator-research-assistant-3090411",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor, Associate Professor and More",
+   "org": "Jammu University",
+   "posts": "22 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-17",
+   "link": "https://www.freejobalert.com/articles/jammu-university-recruitment-2026-assistant-professor-3090409",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "DEO, MTS and More",
+   "org": "AIIMS Bhubaneswar",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-deo-mts-research-assistant-3090403",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Assistant/Office Assistant/DEO, Project Manager and More",
+   "org": "UHF",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/uhf-recruitment-2026-project-assistant-office-assistant-deo-3090103",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "HPPSC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-31",
+   "link": "https://www.freejobalert.com/articles/hppsc-assistant-professor-recruitment-2026-apply-online-3086845",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Technician",
+   "org": "CSIR-CBRI",
+   "posts": "49 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-14",
+   "link": "https://www.freejobalert.com/articles/csir-cbri-recruitment-2026-electrician-medical-lab-technician-3090362",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Group B & C Posts",
+   "org": "PGIMER",
+   "posts": "47 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-30",
+   "link": "https://www.freejobalert.com/articles/pgimer-chandigarh-group-b-and-c-recruitment-2026-27-apply-online-for-47-posts-3090364",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident (Nuclear Medicine)",
+   "org": "ACTREC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/actrec-senior-resident-nuclear-medicine-recruitment-2026-3090351",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Technical Assistant",
+   "org": "VNMKV",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/vnmkv-technical-assistant-recruitment-2026-3090341",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Village Panchayat Secretary",
+   "org": "TNRD Chengalpattu",
+   "posts": "73 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/tnrd-chengalpattu-village-panchayat-secretary-recruitment-2026-3090335",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "ESIC Kalaburagi",
+   "posts": "28 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/esic-kalaburagi-faculty-recruitment-2026-3090316",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "ESIC Kalaburagi",
+   "posts": "21 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/esic-kalaburagi-senior-resident-recruitment-2026-walkin-for-21-posts-3090313",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Laboratory Technical Officer, Pharmacy Officer and More",
+   "org": "District Health and Family Welfare Office, Chikkaballapur",
+   "posts": "28 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/district-health-and-family-welfare-office-recruitment-2026-nursing-3090298",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "AMU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/amu-assistant-professor-kulliyat-recruitment-2026-3090296",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "IIT Tirupati",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/iit-tirupati-junior-research-fellow-computer-science-recruitment-2026-3090294",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident / Senior Demonstrator",
+   "org": "AIIMS Awantipora",
+   "posts": "31 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/aiims-awantipora-recruitment-2026-senior-resident-senior-demonstrator-3090265",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Project Fellow",
+   "org": "NCERT",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/ncert-junior-project-fellow-recruitment-2026-3090186",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "D. R. Mane Mahavidyalaya",
+   "posts": "14 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/d-r-mane-mahavidyalaya-recruitment-2026-assistant-professor-3090182",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Associate - I",
+   "org": "ARI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/ari-research-associate-i-recruitment-2026-3090165",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "AIIMS Kalyani",
+   "posts": "115 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-31",
+   "link": "https://www.freejobalert.com/articles/aiims-kalyani-faculty-recruitment-2026-apply-online-for-115-professor-associate-professor-and-more-posts-3090131",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor (Grade-I/Grade-II)",
+   "org": "IIT Mandi",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/iit-mandi-assistant-professor-grade-i-grade-ii-recruitment-2026-3090081",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Teaching Staff (English, Hindi, History, Economics, Zoology, Commerce)",
+   "org": "GGDSD College Palwal",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/ggdsd-college-palwal-recruitment-2026-teaching-staff-3090068",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "One Year Fellowship in Patient Blood Management in Oncology, Senior Resident",
+   "org": "TMC HBCH Varanasi",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-27",
+   "link": "https://www.freejobalert.com/articles/tmc-hbch-varanasi-recruitment-2026-senior-resident-fellowship-3090054",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Shift Duty Medical Officer (SDMO), General Duty Medical Officer (GDMO) and More",
+   "org": "GAIL",
+   "posts": "15 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/gail-medical-consultants-recruitment-2026-officer-consultant-3090049",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant, Registrar and More",
+   "org": "NIPER Hyderabad",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-10",
+   "link": "https://www.freejobalert.com/articles/niper-hyderabad-recruitment-2026-apply-online-for-7-assistant-registrar-more-posts-3090044",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor Economics",
+   "org": "AMU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/amu-assistant-professor-contractual-economics-recruitment-2026-3090019",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Facility Administrator",
+   "org": "IIM Mumbai",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iim-mumbai-facility-administrator-recruitment-2026-3090014",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Post-Doctoral Fellow",
+   "org": "IIM Mumbai",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iim-mumbai-post-doctoral-fellow-recruitment-2026-3090012",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Administrative Services Apprentice, Accounts and Audit Apprentice and More",
+   "org": "ISI",
+   "posts": "52 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-21",
+   "link": "https://www.freejobalert.com/articles/isi-recruitment-2026-administrative-services-apprentice-3090008",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "AIIMS Nagpur",
+   "posts": "72 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-11",
+   "link": "https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-professor-associate-professor-3090007",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Driver cum Mechanic, Fitter and More",
+   "org": "CSIR-NML",
+   "posts": "28 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/csir-nml-recruitment-2027-driver-cum-mechanic-fitter-plumber-3085531",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Accountant, Assistant Section Officer and More",
+   "org": "APPSC",
+   "posts": "720 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/appsc-group-ii-recruitment-2026-3073316",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Clerk, Engineer, Scientific Officer and Other Posts",
+   "org": "TIFR Hyderabad",
+   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/tifr-hyderabad-recruitment-2026-project-clerk-3089996",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Assistant, Junior Technician and More",
+   "org": "IIIT Kota",
+   "posts": "30 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/iiit-kota-recruitment-2026-junior-assistant-junior-technician-3089980",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "IIIT Kota",
+   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/iiit-kota-recruitment-2026-professor-associate-professor-3089978",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Peon / Orderly (Anusevak / Adeshpal), Sweeper",
+   "org": "Civil Court, Ramgarh",
+   "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-13",
+   "link": "https://www.freejobalert.com/articles/civil-court-ramgarh-recruitment-2026-peon-orderly-sweeper-3089952",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Molecular Biologist, Analyst and More",
+   "org": "BRDC",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/brdc-recruitment-2026-molecular-biologist-analyst-3089950",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "NFSU Dharwad",
+   "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/nfsu-dharwad-recruitment-2026-assistant-professor-3089902",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate - I",
+   "org": "ARI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/ari-project-associate-i-recruitment-2026-3089900",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Project Associate, Project Associate",
+   "org": "ICAR-NBSS&LUP",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/icar-nbss-lup-recruitment-2026-project-associate-sr-project-associate-3089894",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Legislative Counsel (Grade IV of Indian Legal Service)",
+   "org": "UPSC",
+   "posts": "8 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/upsc-assistant-legislative-counsel-grade-iv-of-indian-recruitment-2026-3089870",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident / Junior Resident",
+   "org": "TMC HBCH Varanasi",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-27",
+   "link": "https://www.freejobalert.com/articles/tmc-hbch-varanasi-senior-resident-junior-resident-recruitment-2026-3089820",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "One Year TMC Fellowship in Molecular Pathology",
+   "org": "HBCH/MPMMCC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-27",
+   "link": "https://www.freejobalert.com/articles/hbch-mpmmcc-one-year-tmc-fellowship-in-molecular-recruitment-2026-3089805",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Medical Officer",
+   "org": "TMC HBCH Varanasi",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/tmc-hbch-varanasi-medical-officer-recruitment-2026-3089801",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor (Radiology, Nuclear Medicine); Consultant (Radiology, Nuclear Medicine, Anaesthesia, Transfusion Medicine, Data Scientist – AI Health, GEN AI Developer – Healthcare Software)",
+   "org": "ILBS",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/ilbs-recruitment-2026-assistant-professor-and-consultant-3089776",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Technical Assistant-I",
+   "org": "IIT BHU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/iit-bhu-project-technical-assistant-i-recruitment-2026-3089725",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "AIIMS Bhubaneswar",
+   "posts": "87 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/aiims-bhubaneswar-senior-resident-recruitment-2026-apply-online-for-87-posts-3089722",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Principal and Professor",
+   "org": "ISDC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-11",
+   "link": "https://www.freejobalert.com/articles/isdc-principal-and-professor-recruitment-2026-3089712",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Research Fellow",
+   "org": "IIT (BHU) Varanasi",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iit-bhu-varanasi-senior-research-fellow-srf-recruitment-2026-3089696",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Special Primary Teacher",
+   "org": "Manipur SSC",
+   "posts": "80 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/manipur-ssc-special-primary-teacher-recruitment-2026-3060112",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Research Scientist-II (Non-Medical) – Occupational Therapist (Neurology), Project Technical Support-III",
+   "org": "AIIMS New Delhi",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/aiims-new-delhi-recruitment-2026-project-research-scientist-3089665",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate",
+   "org": "IISER Bhopal",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/iiser-bhopal-project-associate-recruitment-2026-3089657",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "IIM Amritsar",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-15",
+   "link": "https://www.freejobalert.com/articles/iim-amritsar-recruitment-2026-professor-associate-professor-3089643",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "PU Chandigarh",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/pu-chandigarh-junior-research-fellow-jrf-recruitment-2026-3089637",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "IIT Hyderabad",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iit-hyderabad-junior-research-fellow-recruitment-2026-apply-online-3089602",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Associate",
+   "org": "IIT Delhi",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/iit-delhi-research-associate-as-sanctioned-recruitment-2026-3089599",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Professor, Associate Professor and More",
+   "org": "IHBAS",
+   "posts": "38 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-10",
+   "link": "https://www.freejobalert.com/articles/ihbas-faculty-recruitment-2026-apply-offline-for-38-professor-associate-professor-and-more-posts-3089595",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "DEO, Nurse and More",
+   "org": "PDUNIPPD",
+   "posts": "100 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/pdunippd-recruitment-2026-apply-online-for-100-deo-nurse-and-more-posts-3089568",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate & Assistant Professor",
+   "org": "NIT Andhra Pradesh",
+   "posts": "104 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-10",
+   "link": "https://www.freejobalert.com/articles/nit-andhra-pradesh-faculty-recruitment-2026-3089560",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Assistant Professor",
+   "org": "DMU",
+   "posts": "29 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-09",
+   "link": "https://www.freejobalert.com/articles/dmu-recruitment-2026-professor-assistant-professor-3089531",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "LDC, UDC and More",
+   "org": "CUPB",
+   "posts": "11 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-09",
+   "link": "https://www.freejobalert.com/articles/cupb-recruitment-2026-ldc-udc-technical-assistant-3089505",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientific Officer",
+   "org": "BARC",
+   "posts": "देखें",
+   "last": "2027-01-12",
+   "link": "https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Specialist, Senior Resident",
+   "org": "ESIC Tiruppur",
+   "posts": "17 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/esic-tiruppur-recruitment-2026-walkin-for-17-specialist-senior-resident-posts-3089462",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Steno Typist",
+   "org": "HP JSV",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/hp-jsv-steno-typist-recruitment-2026-3089457",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Circle Defence Banking Advisor (CDBA), Circle Advisor (CAPF)",
+   "org": "SBI",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/sbi-recruitment-2026-circle-defence-banking-advisor-and-circle-advisor-3089455",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Associate, Project Assistant and More",
+   "org": "CSIR-CMERI",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/csir-cmeri-recruitment-2026-walkin-for-19-project-associate-project-assistant-and-more-posts-3089450",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Peon, Typist and More",
+   "org": "Raichur District Court",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/raichur-district-court-recruitment-2026-apply-online-for-7-peon-typist-stenographer-posts-3089448",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "NIT Kurukshetra",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/nit-kurukshetra-junior-research-fellow-recruitment-2026-apply-online-3089446",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "AIIMS Bibinagar",
+   "posts": "51 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/aiims-bibinagar-faculty-recruitment-2026-apply-online-for-51-professor-associate-professor-and-more-posts-3089407",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "DGM (Incident Response)",
+   "org": "SBI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/sbi-dgm-incident-response-recruitment-2026-3089384",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Peon, Typist and More",
+   "org": "Raichur District Court",
+   "posts": "23 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/raichur-district-court-recruitment-2026-peon-typist-3089347",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "NIT Kurukshetra",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/nit-kurukshetra-junior-research-fellow-jrf-recruitment-2026-3089338",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Field Operation Engineer, Project Engineer and More",
+   "org": "BEL",
+   "posts": "23 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/bel-recruitment-2026-apply-online-for-23-field-operation-engineer-project-engineer-and-more-posts-3084034",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Ayush Doctor, Multipurpose Staff and More",
+   "org": "DHFWS",
+   "posts": "24 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/dhfws-recruitment-2026-ayush-doctor-multipurpose-staff-3087530",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor (Journalism & Mass Communication), Assistant Professor (Visual Communication & Multimedia Technology)",
+   "org": "JCBUST",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/jcbust-recruitment-2026-assistant-professor-3089327",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Laboratory Assistant, Junior Scientific Officer and More",
+   "org": "NFSU Chennai",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/nfsu-chennai-recruitment-2026-laboratory-assistant-3089325",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "General Duty Medical Officer (GDMO), Medical Officer",
+   "org": "Rampurhat Health District",
+   "posts": "12 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/rampurhat-health-district-recruitment-2026-medical-officer-and-gdmo-3079508",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow (JRF) - Research",
+   "org": "IIT Kharagpur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3089311",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "ESIC Medical College & Hospital Indore",
+   "posts": "77 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/esic-medical-college-hospital-indore-recruitment-2026-apply-online-for-77-professor-associate-professor-and-more-posts-3089307",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Care work for differently abled students",
+   "org": "MGU",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/mgu-care-work-for-differently-abled-students-recruitment-2026-3089280",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Sericulture Demonstrator, Sericulture Promoter",
+   "org": "KEA",
+   "posts": "57 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/kea-recruitment-2026-apply-online-for-57-sericulture-demonstrator-sericulture-promoter-posts-3089243",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Architect",
+   "org": "PWD Puducherry",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-19",
+   "link": "https://www.freejobalert.com/articles/pwd-puducherry-assistant-architect-recruitment-2026-3089198",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Accounts Executive",
+   "org": "TISS",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/tiss-senior-accounts-executive-recruitment-2026-3089166",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Finance Officer, Assistant Engineer and More",
+   "org": "Tripura University",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-10",
+   "link": "https://www.freejobalert.com/articles/tripura-university-recruitment-2026-finance-officer-3089162",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor (on Guest Basis)",
+   "org": "KNC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/knc-assistant-professor-on-guest-basis-recruitment-2026-3089123",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Steno, Deputy Registrar and More",
+   "org": "AUD Delhi",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/aud-delhi-recruitment-2026-apply-online-for-6-steno-deputy-registrar-and-more-posts-3082173",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant General Manager, Computer Technician and More",
+   "org": "MPRDC",
+   "posts": "36 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-03",
+   "link": "https://www.freejobalert.com/articles/mprdc-recruitment-2026-computer-technician-assistant-general-manager-3089092",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Research Scientist - I",
+   "org": "ARI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/ari-project-research-scientist-i-recruitment-2026-3089089",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Computer Operator & Programming Assistant, ITI Apprentice and More",
+   "org": "ARDE",
+   "posts": "67 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/arde-recruitment-2026-computer-operator-programming-assistant-3089083",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Multiskilled (Ward Boy), Multiskilled (Ayah)",
+   "org": "TMC",
+   "posts": "30 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/tmc-recruitment-2026-ward-boy-ayah-3089082",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Young Professional-I, Young Professional-II",
+   "org": "ICAR-IARI",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/icar-iari-recruitment-2026-young-professional-i-young-professional-ii-3089054",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Graduate Apprentice, Diploma Apprentice",
+   "org": "ARDE",
+   "posts": "38 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/arde-recruitment-2026-graduate-apprentice-diploma-apprentice-3089033",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "IIEST Shibpur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iiest-shibpur-junior-research-fellow-jrf-recruitment-2026-3088991",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Operator (Effluent Treatment Plant)",
+   "org": "Jadavpur University",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/jadavpur-university-operator-effluent-treatment-plant-recruitment-2026-3088983",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Engineer",
+   "org": "IPA",
+   "posts": "28 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/ipa-alhw-junior-engineer-recruitment-2026-3086927",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Assistant, Junior Accountant and More",
+   "org": "WCD&SC Nizamabad",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/wcd-sc-recruitment-2026-junior-assistant-junior-accountant-3088952",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Accounts Officer",
+   "org": "IIFT",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iift-accounts-officer-on-deputation-recruitment-2026-3088935",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Operative Trainee, Manager and More",
+   "org": "MIDHANI",
+   "posts": "17 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/midhani-recruitment-2027-junior-operative-trainee-manager-3088922",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Yoga Instructor",
+   "org": "IIM Lucknow",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/iim-lucknow-yoga-instructor-part-time-recruitment-2026-3088921",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Associate Professor, Assistant Professor",
+   "org": "BKNMU",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/bknmu-faculty-recruitment-2026-3088917",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Trade Apprentice, Technician Apprentice",
+   "org": "IOCL",
+   "posts": "59 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/iocl-mathura-refinery-apprentice-recruitment-2026-3088869",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Contractual Pharmacist, Contractual Public Health Assistant",
+   "org": "OIL",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/oil-recruitment-2026-contractual-pharmacist-3088863",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "BKNMU",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/bknmu-recruitment-2026-assistant-professor-3088767",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Executive Director & Unit-In-Charge",
+   "org": "HOCL",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/hocl-executive-director-unit-in-charge-recruitment-2026-3088760",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Hindi Translator",
+   "org": "DPA",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/dpa-hindi-translator-recruitment-2027-3088741",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Engineer",
+   "org": "IIIT Nagpur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/iiit-nagpur-project-engineer-recruitment-2026-3088737",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Scientist cum Head",
+   "org": "Directorate of Agriculture, Manipur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/directorate-of-agriculture-manipur-senior-scientist-recruitment-2026-3088704",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professional Expert (Legal)",
+   "org": "BRIC-THSTI",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/bric-thsti-professional-expert-legal-recruitment-2026-3088698",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor",
+   "org": "SVNIT",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/svnit-professor-recruitment-2026-3074475",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor Grade-I",
+   "org": "SVNIT",
+   "posts": "17 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/svnit-assistant-professor-grade-i-recruitment-2026-apply-online-for-17-posts-3074154",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "MCD",
+   "posts": "18 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/mcd-senior-resident-recruitment-2026-walkin-for-18-posts-3088622",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Postdoctoral Fellow",
+   "org": "NIT Raipur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/nit-raipur-postdoctoral-fellow-recruitment-2026-3088620",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Superintendent, Personal Assistant",
+   "org": "IIEST Shibpur",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/iiest-shibpur-recruitment-2026-apply-online-for-5-superintendent-personal-assistant-posts-3084249",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientist-C (Medical), Scientist-C (Non-Medical)",
+   "org": "ICMR",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/icmr-scientist-recruitment-2027-3088589",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Programme Assistant, Programme Lead and More",
+   "org": "ZSI",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/zsi-recruitment-2026-apply-offline-for-4-programme-assistant-programme-lead-and-more-posts-3088553",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Resident",
+   "org": "MCD Kasturba Hospital",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/mcd-kasturba-hospital-junior-resident-recruitment-2026-3088510",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "MCD Kasturba Hospital",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/mcd-kasturba-hospital-recruitment-2026-senior-resident-3088502",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior- PAT",
+   "org": "CSIR-IHBT",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/csir-ihbt-senior-pat-recruitment-2026-3088492",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Scientist - I",
+   "org": "NIPER Guwahati",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/niper-guwahati-project-scientist-i-recruitment-2026-3088480",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Counselor",
+   "org": "IIEST Shibpur",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/iiest-shibpur-counselor-recruitment-2026-3088470",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Technical Support-III, CHW",
+   "org": "AMC Dibrugarh",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/amc-dibrugarh-recruitment-2026-project-technical-support-iii-chw-3088464",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Exploration and Excavation Officer / Assistant Director (Conservation) / Conservation Officer (Bihar Archaeology Service)",
+   "org": "BPSC",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-22",
+   "link": "https://www.freejobalert.com/articles/bpsc-exploration-and-excavation-officer-assistant-recruitment-2027-3088454",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow (JRF), Project Assistant",
+   "org": "IIT Jammu",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/iit-jammu-recruitment-2026-junior-research-fellow-project-assistant-3088446",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Associate",
+   "org": "IISER Bhopal",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/iiser-bhopal-research-associate-ra-recruitment-2026-3087766",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Scientist-I, Senior Research Fellow",
+   "org": "ZSI",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/zsi-recruitment-2026-project-scientist-i-senior-research-fellow-3088364",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Accounts Officer, Accountant and Programmer",
+   "org": "NIHFW",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-18",
+   "link": "https://www.freejobalert.com/articles/nihfw-recruitment-2026-accountant-accounts-officer-3078058",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Assistant, Assistant Professor and More",
+   "org": "JDSG College",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/jdsg-college-recruitment-2026-junior-assistant-library-assistant-3088350",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Grade-3 and Peon",
+   "org": "Commercial Tax Department MP",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/commercial-tax-department-mp-recruitment-2027-assistant-peon-3088344",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "Burari Hospital Delhi",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/burari-hospital-delhi-senior-resident-recruitment-2026-walkin-3088269",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "ITI, Graduate and More",
+   "org": "BEL",
+   "posts": "38 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/bel-apprentice-recruitment-2026-3088222",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Stenographer Gr. III",
+   "org": "District & Sessions Judge SBS Nagar",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/district-sessions-judge-sbs-nagar-stenographer-gr-iii-recruitment-2027-3088134",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "SPA Vijayawada",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-05",
+   "link": "https://www.freejobalert.com/articles/spa-vijayawada-recruitment-2027-assistant-professor-3087926",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Male Nursing Assistant, Lab Technician and More",
+   "org": "NLC",
+   "posts": "56 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/nlc-nurse-and-paramedics-recruitment-2027-3087920",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "One Year TMC Fellow in Cancer Imaging, One Year TMC Fellow in Breast Imaging and More",
+   "org": "TMC",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/tmc-recruitment-2026-fellow-3087908",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Executive Engineer, Assistant Traffic Manager and More",
+   "org": "DPA",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/dpa-recruitment-2027-assistant-executive-engineer-3087902",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Librarian, Deputy Librarian and More",
+   "org": "CIHTS",
+   "posts": "45 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/cihts-recruitment-2027-ldc-staff-car-driver-udc-3087852",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Program Assistant, Programme Lead and More",
+   "org": "ZSI",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/zsi-recruitment-2026-program-assistant-programme-lead-3087840",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Rehabilitation Psychologist or Clinical Psychologist, Sr. Prosthetist/Orthotist and More",
+   "org": "IRCS Kullu",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/ircs-kullu-recruitment-2026-sr-prosthetist-orthotist-3087838",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "PDS Dealer (Fair Price Shop)",
+   "org": "Collectorate, Khagaria",
+   "posts": "83 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/collectorate-khagaria-pds-dealer-fair-price-shop-recruitment-2026-3087816",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Fitter, Electrician and More",
+   "org": "CSIR-CECRI",
+   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/csir-cecri-recruitment-2026-fitter-electrician-plumber-3087747",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "NIFTEM",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/niftem-junior-research-fellow-jrf-recruitment-2026-3087697",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "House Father (Grihpati)",
+   "org": "Office of the Deputy Commissioner, Gumla",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/office-of-the-deputy-commissioner-gumla-house-father-recruitment-2026-3087656",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Lady Supervisor (Female)",
+   "org": "DSC",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-06",
+   "link": "https://www.freejobalert.com/articles/dsc-lady-supervisor-female-recruitment-2027-3087642",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Trade Apprentice, Technician Apprentice",
+   "org": "IOCL",
+   "posts": "324 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/iocl-panipat-refinery-apprentice-recruitment-2026-3087632",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Management Trainee, Junior Officer and More",
+   "org": "National Seeds Corporation",
+   "posts": "177 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-08",
+   "link": "https://www.freejobalert.com/articles/national-seeds-corporation-trainee-recruitment-2026-3087600",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Grade A Officer",
+   "org": "RBI",
+   "posts": "40 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Rajbhasha-Hindi Translator Grade III",
+   "org": "BHEL",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/bhel-rajbhasha-hindi-translator-recruitment-2026-apply-online-3087486",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Resident, Consultant and More",
+   "org": "BRIC-THSTI",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/bric-thsti-recruitment-2026-junior-resident-consultant-3087323",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "IIFM",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-01",
+   "link": "https://www.freejobalert.com/articles/iifm-faculty-recruitment-2027-3087084",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "PDS Dealer (Public Distribution System Shop Licence)",
+   "org": "Collectorate Munger",
+   "posts": "41 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/collectorate-munger-pds-dealer-public-distribution-recruitment-2026-3086999",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientist-C (Medical), Scientist-C (Non-Medical)",
+   "org": "ICMR",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-04",
+   "link": "https://www.freejobalert.com/articles/icmr-recruitment-2027-scientist-c-medical-scientist-c-non-medical-3086955",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow, Lab Assistant and More",
+   "org": "NCCS",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/nccs-recruitment-2026-junior-research-fellow-lab-assistant-3086925",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Technical Assistant, Technical Assistant and More",
+   "org": "DU",
+   "posts": "112 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/du-non-teaching-recruitment-2026-3086916",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor Grade-I, Assistant Professor Grade-II",
+   "org": "IIT (BHU)",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/iit-bhu-recruitment-2026-assistant-professor-3086888",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "System Analyst, Management Assistant",
+   "org": "BRIC NABI",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/bric-nabi-recruitment-2026-apply-online-for-2-system-analyst-management-assistant-posts-3086797",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Superintending Engineer",
+   "org": "PWD",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-06",
+   "link": "https://www.freejobalert.com/articles/pwd-superintending-engineer-recruitment-2027-3086488",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident (Non-DM/MCh)",
+   "org": "AIIMS Rajkot",
+   "posts": "98 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-11",
+   "link": "https://www.freejobalert.com/articles/aiims-rajkot-recruitment-2027-senior-resident-non-dm-mch-3086516",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Project Assistant, JRF and More",
+   "org": "CSIR CEERI",
+   "posts": "17 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/csir-ceeri-recruitment-2026-apply-online-for-17-project-assistant-jrf-and-more-posts-3086595",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Software Engineer, Assistant Manager (IT Infrastructure)",
+   "org": "OCAC",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/ocac-recruitment-2026-software-engineer-and-assistant-manager-3086510",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "SRHC",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/srhc-recruitment-2026-senior-resident-3086438",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "GGSGH",
+   "posts": "9 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "",
+   "link": "https://www.freejobalert.com/articles/ggsgh-senior-resident-recruitment-2026-walkin-for-9-posts-3076947",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Principal, Professor and More",
+   "org": "JAU",
+   "posts": "14 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/jau-recruitment-2026-apply-online-for-14-principal-professor-and-more-posts-3086369",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Laboratory Assistant, Technical Assistant and More",
+   "org": "Delhi University",
+   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/delhi-university-recruitment-2026-laboratory-assistant-technical-assistant-3086347",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "Burari Hospital",
+   "posts": "17 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/burari-hospital-recruitment-2026-senior-resident-3086335",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Multi Tasking Staff",
+   "org": "CSIR-NPL",
+   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-23",
+   "link": "https://www.freejobalert.com/articles/csir-npl-multi-tasking-staff-recruitment-2026-3081095",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Cath Lab Technician",
+   "org": "AIIMS Bathinda",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/aiims-bathinda-junior-cath-lab-technician-recruitment-2026-apply-online-3086182",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Senior Resident",
+   "org": "ESIC",
+   "posts": "58 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/esic-recruitment-2026-senior-resident-3086147",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "ESIC",
+   "posts": "48 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/esic-recruitment-2026-professor-associate-professor-3086143",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Assistant, Junior Engineer and More",
+   "org": "IIIT Lucknow",
+   "posts": "15 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-31",
+   "link": "https://www.freejobalert.com/articles/iiit-lucknow-recruitment-2027-junior-assistant-junior-engineer-3086098",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Lineman",
+   "org": "PSPCL",
+   "posts": "2500 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/pspcl-lineman-apprentice-recruitment-2026-3085749",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Draftsman, Surveyor and More",
+   "org": "UKSSSC",
+   "posts": "186 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/uksssc-recruitment-2027-apply-online-for-186-draftsman-surveyor-and-more-posts-3086025",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "DEO, Occupational Therapist and More",
+   "org": "SVNIRTAR",
+   "posts": "75 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-30",
+   "link": "https://www.freejobalert.com/articles/svnirtar-recruitment-2026-deo-occupational-therapist-3086020",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Veterinary Officer, Assistant Director and More",
+   "org": "WBPSC",
+   "posts": "237 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/wbpsc-recruitment-2026-apply-online-for-237-veterinary-officer-assistant-director-and-more-posts-3085936",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Veterinary Pharmacist",
+   "org": "WBPSC",
+   "posts": "100 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/wbpsc-veterinary-pharmacist-recruitment-2026-3085927",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Livestock Development Assistant",
+   "org": "WBPSC",
+   "posts": "270 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-27",
+   "link": "https://www.freejobalert.com/articles/wbpsc-livestock-development-assistant-recruitment-2026-3085920",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Assistant, Clerk / Typist and More",
+   "org": "NIEPID",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/niepid-recruitment-2026-apply-offline-for-19-assistant-clerk-typist-and-more-posts-3085837",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor, Associate Professor and More",
+   "org": "IISER Berhampur",
+   "posts": "14 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-07",
+   "link": "https://www.freejobalert.com/articles/iiser-berhampur-faculty-recruitment-2027-3085739",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Office Assistant, Pharmacist and More",
+   "org": "CIHTS",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/cihts-recruitment-2026-junior-office-assistant-pharmacist-3085487",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Managerial Assistant, Administrative Officer and More",
+   "org": "BRIC-CDFD",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-18",
+   "link": "https://www.freejobalert.com/articles/bric-cdfd-recruitment-2027-junior-managerial-assistant-3085621",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Technical Assistant (Accounts) and Technical Assistant",
+   "org": "NPC",
+   "posts": "15 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/npc-recruitment-2026-technical-assistant-3085558",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "General Duty Medical Officer, Sr. Medical Officer (Specialist)",
+   "org": "BHEL",
+   "posts": "33 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/bhel-recruitment-2026-medical-officer-gdmo-3085539",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Deputy Commissioner of Endowments",
+   "org": "APPSC",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/appsc-deputy-commissioner-of-endowments-recruitment-2026-3085489",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor in Education",
+   "org": "Partap College of Education",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-27",
+   "link": "https://www.freejobalert.com/articles/partap-college-of-education-professor-in-education-recruitment-2026-3085378",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Member",
+   "org": "DCWSS",
+   "posts": "3 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/dcwss-member-recruitment-2026-apply-offline-3085209",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Lecturer",
+   "org": "KEA",
+   "posts": "778 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/kea-lecturer-recruitment-2026-3085148",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "IIIT Bhopal",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "",
+   "link": "https://www.freejobalert.com/articles/iiit-bhopal-junior-research-fellow-recruitment-2026-apply-online-3084686",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientist-D",
+   "org": "ICMR",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/icmr-scientist-recruitment-2026-apply-online-3084647",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor",
+   "org": "Saint Sahara College of Education",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/saint-sahara-college-of-education-assistant-professor-recruitment-2026-3084504",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor and More",
+   "org": "AIIMS Gorakhpur",
+   "posts": "56 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/aiims-gorakhpur-recruitment-2026-professor-associate-professor-3084439",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Trainee Engineer and Officer",
+   "org": "NHPC",
+   "posts": "47 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/nhpc-trainee-engineer-and-officer-recruitment-2026-3084355",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Trainee Officer",
+   "org": "NHPC",
+   "posts": "44 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/nhpc-trainee-officer-recruitment-2026-3084348",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Field Engineer, Field Officer",
+   "org": "THDCIL",
+   "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/thdcil-recruitment-2026-3084313",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Trainee Engineer",
+   "org": "NHPC",
+   "posts": "205 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-26",
+   "link": "https://www.freejobalert.com/articles/nhpc-trainee-engineer-recruitment-2026-3084247",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Professor, Associate Professor and More",
+   "org": "AIIMS Bilaspur",
+   "posts": "73 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-apply-offline-for-73-professor-associate-professor-and-more-posts-3084131",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Civil Judge",
+   "org": "Karnataka High Court",
+   "posts": "91 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-25",
+   "link": "https://www.freejobalert.com/articles/karnataka-high-court-civil-judge-recruitment-2026-3084099",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "MTS, LDC and More",
+   "org": "IWST",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/iwst-recruitment-2026-apply-offline-for-10-mts-ldc-technical-assistant-posts-3083922",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "MTS, Driver and More",
+   "org": "CSIR",
+   "posts": "29 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/csir-recruitment-2026-mts-driver-3083131",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Research Associate",
+   "org": "IIT Jammu",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iit-jammu-research-associate-ra-recruitment-2026-3083436",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Superintendent (Personal Secretary), Assistant Superintendent (Stores/Commercial)",
+   "org": "GSL",
+   "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-24",
+   "link": "https://www.freejobalert.com/articles/gsl-recruitment-2026-assistant-superintendent-3083393",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Counsellor",
+   "org": "AIIMS Bathinda",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/aiims-bathinda-counsellor-psychiatry-recruitment-2026-3083237",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Technical Assistant, Weaving Supervisor and More",
+   "org": "OSSC",
+   "posts": "132 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-28",
+   "link": "https://www.freejobalert.com/articles/ossc-recruitment-2026-technical-assistant-weaving-supervisor-3082735",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientist-D (Non-Medical)",
+   "org": "ICMR",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/icmr-scientist-d-non-medical-recruitment-2026-3083098",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Executive Engineer, Deputy General Manager and More",
+   "org": "NLC India",
+   "posts": "145 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-19",
+   "link": "https://www.freejobalert.com/articles/nlc-india-executive-recruitment-2026-3081657",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Security Assistant",
+   "org": "CSIR-SERC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-21",
+   "link": "https://www.freejobalert.com/articles/csir-serc-security-assistant-recruitment-2026-3082900",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Junior Research Fellow",
+   "org": "RRI",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/rri-junior-research-fellow-jrf-recruitment-2026-3082854",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Forest Guard",
+   "org": "Karnataka Forest Department",
+   "posts": "95 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/karnataka-forest-department-forest-guard-recruitment-2026-3082441",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Lower Division Clerk",
+   "org": "Central University of Rajasthan",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-20",
+   "link": "https://www.freejobalert.com/articles/central-university-of-rajasthan-non-teaching-recruitment-2026-apply-online-for-lower-division-clerk-posts-3075253",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Director",
+   "org": "DEPwD",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-29",
+   "link": "https://www.freejobalert.com/articles/depwd-director-recruitment-2026-3081860",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Intern",
+   "org": "NCPCR",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "",
+   "link": "https://www.freejobalert.com/articles/ncpcr-intern-recruitment-2026-3081780",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientist-H, Scientist-G and More",
+   "org": "BRIC-THSTI",
+   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-17",
+   "link": "https://www.freejobalert.com/articles/bric-thsti-recruitment-2027-scientist-3081773",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Assistant Professor (Grade-I/II)",
+   "org": "IIT Delhi",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-assistant-professor-grade-i-ii-3081770",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Associate Professor, Professor",
+   "org": "IIT Delhi",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-associate-professor-professor-3081597",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Professor, Associate Professor",
+   "org": "GSV",
+   "posts": "19 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/gsv-recruitment-2026-professor-associate-professor-3081260",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Principal",
+   "org": "Nowboicha College",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-06",
+   "link": "https://www.freejobalert.com/articles/nowboicha-college-principal-recruitment-2027-apply-offline-3080164",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Guest Narrator Artist, Video Editor",
+   "org": "NIEPVD",
+   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "",
+   "link": "https://www.freejobalert.com/articles/niepvd-recruitment-2026-apply-online-for-guest-narrator-artist-video-editor-posts-3079200",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Law Officer",
+   "org": "MPPSC",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-22",
+   "link": "https://www.freejobalert.com/articles/mppsc-law-officer-recruitment-2026-apply-online-3078901",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientist",
+   "org": "CDFD",
+   "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2026-12-31",
+   "link": "https://www.freejobalert.com/articles/cdfd-recruitment-2026-scientist-3076102",
+   "pwbd": 1
+  },
+  {
+   "kind": "offline",
+   "title": "Accountant",
+   "org": "ABVTCDS",
+   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "",
+   "link": "https://www.freejobalert.com/articles/abvtcds-accountant-recruitment-2026-apply-offline-3075062",
+   "pwbd": 1
+  }
+ ]
 }
