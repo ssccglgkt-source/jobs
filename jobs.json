@@ -1,6 +1,24 @@
 {
- "updated": "2027-01-01T16:10:39.552841Z",
+ "updated": "2027-01-01T22:22:16.196470Z",
  "jobs": [
+  {
+   "kind": "gov",
+   "title": "Guest Lecturer",
+   "org": "VBSPU",
+   "posts": "7 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-01-09",
+   "link": "https://www.freejobalert.com/articles/vbspu-recruitment-2027-guest-lecturer-3095975",
+   "pwbd": 1
+  },
+  {
+   "kind": "gov",
+   "title": "Scientist-D, Scientist-C",
+   "org": "BRIC-NABI",
+   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
+   "last": "2027-02-01",
+   "link": "https://www.freejobalert.com/articles/bric-nabi-recruitment-2027-scientist-d-scientist-c-3095969",
+   "pwbd": 1
+  },
   {
    "kind": "gov",
    "title": "Assistant Professor",
@@ -1983,15 +2001,6 @@
   },
   {
    "kind": "gov",
-   "title": "Medical Officer, Staff Nurse",
-   "org": "DHS Jagtial",
-   "posts": "2 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/dhs-jagtial-recruitment-2026-staff-nurse-medical-officer-3093376",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
    "title": "Operator (Chemical) Trainee",
    "org": "RCFL",
    "posts": "50 कुल पोस्ट (इनमें PwBD आरक्षित)",
@@ -2298,15 +2307,6 @@
   },
   {
    "kind": "gov",
-   "title": "Junior Assistant, Cook and More",
-   "org": "Sangareddy District",
-   "posts": "48 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/sangareddy-district-recruitment-2026-junior-assistant-cook-3092646",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
    "title": "Member",
    "org": "CWC",
    "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
@@ -2537,15 +2537,6 @@
    "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
    "last": "2027-01-04",
    "link": "https://www.freejobalert.com/articles/npcc-recruitment-2026-junior-engineer-site-engineer-3092091",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Trade Apprentice, Technician Apprentice",
-   "org": "IOCL",
-   "posts": "34 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/iocl-recruitment-2026-trade-apprentice-3092050",
    "pwbd": 1
   },
   {
@@ -2811,15 +2802,6 @@
   },
   {
    "kind": "gov",
-   "title": "Research Associate",
-   "org": "Hansraj College",
-   "posts": "1 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/hansraj-college-research-associate-ra-recruitment-2026-3091081",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
    "title": "Young Professional-1",
    "org": "ICAR-IARI",
    "posts": "4 कुल पोस्ट (इनमें PwBD आरक्षित)",
@@ -3054,47 +3036,11 @@
   },
   {
    "kind": "gov",
-   "title": "Project Clerk, Engineer, Scientific Officer and Other Posts",
-   "org": "TIFR Hyderabad",
-   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/tifr-hyderabad-recruitment-2026-project-clerk-3089996",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Junior Assistant, Junior Technician and More",
-   "org": "IIIT Kota",
-   "posts": "30 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/iiit-kota-recruitment-2026-junior-assistant-junior-technician-3089980",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Professor, Associate Professor and More",
-   "org": "IIIT Kota",
-   "posts": "25 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/iiit-kota-recruitment-2026-professor-associate-professor-3089978",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
    "title": "Peon / Orderly (Anusevak / Adeshpal), Sweeper",
    "org": "Civil Court, Ramgarh",
    "posts": "13 कुल पोस्ट (इनमें PwBD आरक्षित)",
    "last": "2027-01-13",
    "link": "https://www.freejobalert.com/articles/civil-court-ramgarh-recruitment-2026-peon-orderly-sweeper-3089952",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Assistant Legislative Counsel (Grade IV of Indian Legal Service)",
-   "org": "UPSC",
-   "posts": "8 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/upsc-assistant-legislative-counsel-grade-iv-of-indian-recruitment-2026-3089870",
    "pwbd": 1
   },
   {
@@ -3207,24 +3153,6 @@
   },
   {
    "kind": "gov",
-   "title": "Computer Operator & Programming Assistant, ITI Apprentice and More",
-   "org": "ARDE",
-   "posts": "67 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/arde-recruitment-2026-computer-operator-programming-assistant-3089083",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Graduate Apprentice, Diploma Apprentice",
-   "org": "ARDE",
-   "posts": "38 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/arde-recruitment-2026-graduate-apprentice-diploma-apprentice-3089033",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
    "title": "Junior Engineer",
    "org": "IPA",
    "posts": "28 कुल पोस्ट (इनमें PwBD आरक्षित)",
@@ -3288,15 +3216,6 @@
   },
   {
    "kind": "gov",
-   "title": "Assistant Grade-3 and Peon",
-   "org": "Commercial Tax Department MP",
-   "posts": "5 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/commercial-tax-department-mp-recruitment-2027-assistant-peon-3088344",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
    "title": "Stenographer Gr. III",
    "org": "District & Sessions Judge SBS Nagar",
    "posts": "6 कुल पोस्ट (इनमें PwBD आरक्षित)",
@@ -3347,15 +3266,6 @@
    "posts": "177 कुल पोस्ट (इनमें PwBD आरक्षित)",
    "last": "2027-01-08",
    "link": "https://www.freejobalert.com/articles/national-seeds-corporation-trainee-recruitment-2026-3087600",
-   "pwbd": 1
-  },
-  {
-   "kind": "gov",
-   "title": "Professor, Associate Professor and More",
-   "org": "IIFM",
-   "posts": "10 कुल पोस्ट (इनमें PwBD आरक्षित)",
-   "last": "2027-01-01",
-   "link": "https://www.freejobalert.com/articles/iifm-faculty-recruitment-2027-3087084",
    "pwbd": 1
   },
   {
